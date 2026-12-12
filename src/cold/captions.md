@@ -1,8 +1,8 @@
 ---
+created: 2026-07-08
 filename: captions.html
 preview: Why I don't caption my photography.
 published: 2026-12-11
-started: 2026-07-08
 type: post
 ---
 
