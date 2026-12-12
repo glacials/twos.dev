@@ -1772,7 +1772,7 @@
     },
     "src/cold/captions.md": {
       "generator": "winter-document-v1",
-      "hash": "9c7a60480b87da63a53d16610a912801187a0ebe2c161720450bb13a3bfe7dcb",
+      "hash": "d87c2143cf2641da65bf4b8793f9dc12510e201f8f5dff539cfc803be0691f9c",
       "kind": "document",
       "outputs": [
         "/captions.html",
