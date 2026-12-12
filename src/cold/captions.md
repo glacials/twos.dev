@@ -171,7 +171,7 @@ Wine labels may have more pizazz than an alphanumeric ID, but they don't
 say much about the flavor beyond a broad category.
 
 Be like the wine, not the wine class.
-[Leave something out.](localhost:8100/english.html#exclude)
+[Leave something out.](/english.html#exclude)
 Let the viewer handle the
 interpretive last mile! Let them bring their life experiences to the table and
 relate with the art in a way that works for them.
