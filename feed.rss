@@ -6,12 +6,188 @@
     <copyright>Copyright 2021–2026 Ben Carlsson</copyright>
     <managingEditor>ben@twos.dev (Ben Carlsson)</managingEditor>
     <pubDate>Thu, 07 Apr 2022 00:00:00 +0000</pubDate>
-    <lastBuildDate>Sun, 25 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://twos.dev/favicon.ico</url>
       <title></title>
       <link></link>
     </image>
+    <item>
+      <title>Don&#39;t Describe Your Art</title>
+      <link>https://twos.dev/captions.html</link>
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&#xA;&#xA;&lt;p&gt;I took a wine tasting class once.&#xA;Partway through, the instructor asked us to write down flavor notes of each wine.&#xA;&#34;No wrong answers, just write what you feel!&#34;&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Confidently writing down notes like &lt;em&gt;sunset&lt;/em&gt; and &lt;em&gt;winter&lt;/em&gt; and &lt;em&gt;Christmas&lt;/em&gt;,&#xA;I later felt embarrassed when the instructor listed the actual notes and congratulated the people who &#34;got them right&#34;.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;I&#39;ll never forget that feeling.&#xA;Of deflatement.&#xA;That for a moment, I&#39;d hatched my own interpretation from nothing.&#xA;Then it was swiped away by an expert and purported naïve.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Photography&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;I&#39;m a photographer, and it helps me to study others&#39; photographs.&#xA;So far I&#39;ve found only two types of photos in this world.&#xA;There&#39;s the type that gives me that feeling back,&#xA;and the type that swipes it away.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;The difference isn&#39;t the composition or colors or angle or subject.&#xA;It&#39;s simply whether or not the artist has described the photograph.&#xA;A title or caption or piece of commentary brings me right back to that wine tasting class, the one where I got it wrong.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Examples&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;I&#39;ve hidden captions below to allow you to interpret the photos for yourself.&#xA;Once you have, reveal the caption.&lt;/p&gt;&#xA;&#xA;&lt;style&gt;&#xA;  .caption-example {&#xA;    margin: 2rem 0 4rem;&#xA;  }&#xA;&#xA;  .caption-example &gt; .thumbnail {&#xA;    aspect-ratio: 3 / 2;&#xA;  }&#xA;&#xA;  .caption-reveal summary {&#xA;    cursor: pointer;&#xA;  }&#xA;&#xA;  .caption-reveal summary[aria-disabled=&#34;true&#34;] {&#xA;    cursor: wait;&#xA;  }&#xA;&#xA;  .caption-reveal p {&#xA;    margin: 0.75rem 0 0;&#xA;  }&#xA;&lt;/style&gt;&#xA;&#xA;&lt;figure class=&#34;gallery-item caption-example&#34; data-gallery-photo=&#34;/img/captions-god.jpg&#34;&gt;&#xA;  &lt;input type=&#34;checkbox&#34; aria-label=&#34;View photo full screen&#34;/&gt;&#xA;  &lt;img alt=&#34;Person looks upward between vertical blue and pink light strips in a neon-lit room.&#34; class=&#34;thumbnail&#34; src=&#34;/img/captions-god.jpg&#34;/&gt;&#xA;  &lt;figcaption class=&#34;caption exif&#34;&gt;&#xA;    &lt;details class=&#34;caption-reveal&#34;&gt;&#xA;      &lt;summary&gt;&amp;lt;click to reveal&amp;gt;&lt;/summary&gt;&#xA;      &lt;p&gt;&lt;em&gt;Does God Exist? #god #religion #christianity #jesusismysavior #deepphotos&lt;/em&gt;&lt;/p&gt;&#xA;    &lt;/details&gt;&#xA;  &lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;figure class=&#34;gallery-item caption-example&#34; data-gallery-photo=&#34;/img/captions-cats.JPG&#34;&gt;&#xA;  &lt;input type=&#34;checkbox&#34; aria-label=&#34;View photo full screen&#34;/&gt;&#xA;  &lt;img alt=&#34;Two terracotta cat figures and two miniature houses sit on a dark shelf among leafy shrubs.&#34; class=&#34;thumbnail&#34; src=&#34;/img/captions-cats.JPG&#34;/&gt;&#xA;  &lt;figcaption class=&#34;caption exif&#34;&gt;&#xA;    &lt;details class=&#34;caption-reveal&#34;&gt;&#xA;      &lt;summary&gt;&amp;lt;click to reveal&amp;gt;&lt;/summary&gt;&#xA;      &lt;p&gt;&lt;em&gt;I thought it was cute that the cats and the houses were the same&#xA;      size! How do they fit in there??&lt;/em&gt;&lt;/p&gt;&#xA;    &lt;/details&gt;&#xA;  &lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;figure class=&#34;gallery-item caption-example&#34; data-gallery-photo=&#34;/img/captions-doll.JPG&#34;&gt;&#xA;  &lt;input type=&#34;checkbox&#34; aria-label=&#34;View photo full screen&#34;/&gt;&#xA;  &lt;img alt=&#34;Weathered wooden display holds Japanese calligraphy, a neighborhood map, and a partially missing English sign.&#34; class=&#34;thumbnail&#34; src=&#34;/img/captions-doll.JPG&#34;/&gt;&#xA;  &lt;figcaption class=&#34;caption exif&#34;&gt;&#xA;    &lt;details class=&#34;caption-reveal&#34;&gt;&#xA;      &lt;summary&gt;&amp;lt;click to reveal&amp;gt;&lt;/summary&gt;&#xA;      &lt;p&gt;&lt;em&gt;They should really take better care of their signage, I nearly got&#xA;      lost.&lt;/em&gt;&lt;/p&gt;&#xA;    &lt;/details&gt;&#xA;  &lt;/figcaption&gt;&#xA;&lt;/figure&gt;&#xA;&#xA;&lt;script&gt;&#xA;  document.querySelectorAll(&#34;.caption-reveal&#34;).forEach((details) =&gt; {&#xA;    const item = details.closest(&#34;.gallery-item&#34;);&#xA;    const input = item.querySelector(&#34;input[type=checkbox]&#34;);&#xA;    const summary = details.querySelector(&#34;summary&#34;);&#xA;    let timer;&#xA;    let ready = false;&#xA;&#xA;    const reset = () =&gt; {&#xA;      window.clearTimeout(timer);&#xA;      timer = undefined;&#xA;      ready = false;&#xA;      details.open = false;&#xA;      summary.setAttribute(&#34;aria-disabled&#34;, &#34;true&#34;);&#xA;      summary.textContent = &#34;&lt;text can be revealed after 5 seconds&gt;&#34;;&#xA;    };&#xA;&#xA;    const sync = () =&gt; {&#xA;      if (!input.checked || !item.classList.contains(&#34;is-active&#34;)) {&#xA;        reset();&#xA;        return;&#xA;      }&#xA;      if (ready || timer) return;&#xA;&#xA;      timer = window.setTimeout(() =&gt; {&#xA;        ready = true;&#xA;        timer = undefined;&#xA;        summary.removeAttribute(&#34;aria-disabled&#34;);&#xA;        summary.textContent = &#34;&lt;click to reveal&gt;&#34;;&#xA;      }, 5000);&#xA;    };&#xA;&#xA;    details.addEventListener(&#34;click&#34;, (event) =&gt; {&#xA;      event.stopPropagation();&#xA;      if (!ready) event.preventDefault();&#xA;    });&#xA;    new MutationObserver(sync).observe(item, {&#xA;      attributes: true,&#xA;      attributeFilter: [&#34;class&#34;],&#xA;    });&#xA;    reset();&#xA;  });&#xA;&lt;/script&gt;&#xA;&#xA;&lt;p&gt;Did I sufficiently ruin the photos for you?&#xA;If you&#39;re like me,&#xA;the photos had some mystery and sparked some imagination.&#xA;Then the author ruined it.&lt;sup class=&#34;footnote-ref&#34; id=&#34;fnref:The-captions-are&#34;&gt;&lt;a href=&#34;#fn:The-captions-are&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&#xA;&#xA;&lt;p&gt;I&#39;ve seen exceptions,&#xA;like a title that participates in the art by misdirection or mystery.&#xA;But in my opinion 99% of the time they detract from it.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;(I&#39;m not including alt text in my critique here, which is purely assistive.)&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;What If You Need To Title Them?&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;I recently created a store for my own photos and,&#xA;needing to put &lt;em&gt;something&lt;/em&gt; in the title field,&#xA;chose to name them by year and order: &lt;code&gt;2026-A&lt;/code&gt; &lt;code&gt;2026-B&lt;/code&gt;, etc.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;In a way this is what wine does on its own.&#xA;Wine labels may have more pizazz than an alphanumeric ID, but they don&#39;t&#xA;say much about the flavor beyond a broad category.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Be like the wine, not the wine class.&#xA;&lt;a href=&#34;localhost:8100/english.html#exclude&#34;&gt;Leave something out.&lt;/a&gt;&#xA;Let the viewer handle the&#xA;interpretive last mile! Let them bring their life experiences to the table and&#xA;relate with the art in a way that works for them.&lt;/p&gt;&#xA;&#xA;&lt;div class=&#34;footnotes&#34;&gt;&#xA;&#xA;&lt;hr/&gt;&#xA;&#xA;&lt;ol&gt;&#xA;&lt;li id=&#34;fn:The-captions-are&#34;&gt;The captions are fake. The photos are my own.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&#xA;&lt;/div&gt;&#xA;&lt;/body&gt;&lt;/html&gt;</description>
+      <content:encoded><![CDATA[<html><head></head><body>
+
+<p>I took a wine tasting class once.
+Partway through, the instructor asked us to write down flavor notes of each wine.
+"No wrong answers, just write what you feel!"</p>
+
+<p>Confidently writing down notes like <em>sunset</em> and <em>winter</em> and <em>Christmas</em>,
+I later felt embarrassed when the instructor listed the actual notes and congratulated the people who "got them right".</p>
+
+<p>I'll never forget that feeling.
+Of deflatement.
+That for a moment, I'd hatched my own interpretation from nothing.
+Then it was swiped away by an expert and purported naïve.</p>
+
+<h2>Photography</h2>
+
+<p>I'm a photographer, and it helps me to study others' photographs.
+So far I've found only two types of photos in this world.
+There's the type that gives me that feeling back,
+and the type that swipes it away.</p>
+
+<p>The difference isn't the composition or colors or angle or subject.
+It's simply whether or not the artist has described the photograph.
+A title or caption or piece of commentary brings me right back to that wine tasting class, the one where I got it wrong.</p>
+
+<h2>Examples</h2>
+
+<p>I've hidden captions below to allow you to interpret the photos for yourself.
+Once you have, reveal the caption.</p>
+
+<style>
+  .caption-example {
+    margin: 2rem 0 4rem;
+  }
+
+  .caption-example > .thumbnail {
+    aspect-ratio: 3 / 2;
+  }
+
+  .caption-reveal summary {
+    cursor: pointer;
+  }
+
+  .caption-reveal summary[aria-disabled="true"] {
+    cursor: wait;
+  }
+
+  .caption-reveal p {
+    margin: 0.75rem 0 0;
+  }
+</style>
+
+<figure class="gallery-item caption-example" data-gallery-photo="/img/captions-god.jpg">
+  <input type="checkbox" aria-label="View photo full screen"/>
+  <img alt="Person looks upward between vertical blue and pink light strips in a neon-lit room." class="thumbnail" src="/img/captions-god.jpg"/>
+  <figcaption class="caption exif">
+    <details class="caption-reveal">
+      <summary>&lt;click to reveal&gt;</summary>
+      <p><em>Does God Exist? #god #religion #christianity #jesusismysavior #deepphotos</em></p>
+    </details>
+  </figcaption>
+</figure>
+
+<figure class="gallery-item caption-example" data-gallery-photo="/img/captions-cats.JPG">
+  <input type="checkbox" aria-label="View photo full screen"/>
+  <img alt="Two terracotta cat figures and two miniature houses sit on a dark shelf among leafy shrubs." class="thumbnail" src="/img/captions-cats.JPG"/>
+  <figcaption class="caption exif">
+    <details class="caption-reveal">
+      <summary>&lt;click to reveal&gt;</summary>
+      <p><em>I thought it was cute that the cats and the houses were the same
+      size! How do they fit in there??</em></p>
+    </details>
+  </figcaption>
+</figure>
+
+<figure class="gallery-item caption-example" data-gallery-photo="/img/captions-doll.JPG">
+  <input type="checkbox" aria-label="View photo full screen"/>
+  <img alt="Weathered wooden display holds Japanese calligraphy, a neighborhood map, and a partially missing English sign." class="thumbnail" src="/img/captions-doll.JPG"/>
+  <figcaption class="caption exif">
+    <details class="caption-reveal">
+      <summary>&lt;click to reveal&gt;</summary>
+      <p><em>They should really take better care of their signage, I nearly got
+      lost.</em></p>
+    </details>
+  </figcaption>
+</figure>
+
+<script>
+  document.querySelectorAll(".caption-reveal").forEach((details) => {
+    const item = details.closest(".gallery-item");
+    const input = item.querySelector("input[type=checkbox]");
+    const summary = details.querySelector("summary");
+    let timer;
+    let ready = false;
+
+    const reset = () => {
+      window.clearTimeout(timer);
+      timer = undefined;
+      ready = false;
+      details.open = false;
+      summary.setAttribute("aria-disabled", "true");
+      summary.textContent = "<text can be revealed after 5 seconds>";
+    };
+
+    const sync = () => {
+      if (!input.checked || !item.classList.contains("is-active")) {
+        reset();
+        return;
+      }
+      if (ready || timer) return;
+
+      timer = window.setTimeout(() => {
+        ready = true;
+        timer = undefined;
+        summary.removeAttribute("aria-disabled");
+        summary.textContent = "<click to reveal>";
+      }, 5000);
+    };
+
+    details.addEventListener("click", (event) => {
+      event.stopPropagation();
+      if (!ready) event.preventDefault();
+    });
+    new MutationObserver(sync).observe(item, {
+      attributes: true,
+      attributeFilter: ["class"],
+    });
+    reset();
+  });
+</script>
+
+<p>Did I sufficiently ruin the photos for you?
+If you're like me,
+the photos had some mystery and sparked some imagination.
+Then the author ruined it.<sup class="footnote-ref" id="fnref:The-captions-are"><a href="#fn:The-captions-are">1</a></sup></p>
+
+<p>I've seen exceptions,
+like a title that participates in the art by misdirection or mystery.
+But in my opinion 99% of the time they detract from it.</p>
+
+<p>(I'm not including alt text in my critique here, which is purely assistive.)</p>
+
+<h2>What If You Need To Title Them?</h2>
+
+<p>I recently created a store for my own photos and,
+needing to put <em>something</em> in the title field,
+chose to name them by year and order: <code>2026-A</code> <code>2026-B</code>, etc.</p>
+
+<p>In a way this is what wine does on its own.
+Wine labels may have more pizazz than an alphanumeric ID, but they don't
+say much about the flavor beyond a broad category.</p>
+
+<p>Be like the wine, not the wine class.
+<a href="localhost:8100/english.html#exclude">Leave something out.</a>
+Let the viewer handle the
+interpretive last mile! Let them bring their life experiences to the table and
+relate with the art in a way that works for them.</p>
+
+<div class="footnotes">
+
+<hr/>
+
+<ol>
+<li id="fn:The-captions-are">The captions are fake. The photos are my own.</li>
+</ol>
+
+</div>
+</body></html>]]></content:encoded>
+      <author>Ben Carlsson</author>
+      <guid>/captions.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Harnesses Are Just Brain Tricks</title>
       <link>https://twos.dev/agents.html</link>
@@ -1591,7 +1767,7 @@ is that bad?</p>
     <item>
       <title>Effective English</title>
       <link>https://twos.dev/english.html</link>
-      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&#xA;&#xA;&lt;p&gt;Like a programming language,&#xA;English&#39;s purpose is to move ideas.&#xA;There are many ways to do the same job,&#xA;some more effective than others.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;But unlike code,&#xA;English presents two roads that ideas can drive down:&#xA;the spoken word and the written word.&#xA;They lead the same place,&#xA;but one is a windy one-lane dirt road full of intersections and backtracking.&#xA;The other is a coastal highway.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;When we write,&#xA;we pave the highway.&#xA;We put in an enormous amount of effort up front to benefit people we don&#39;t even know will come.&#xA;If we instead write as if we are speaking,&#xA;the highway is quickly eroded by waters of disinterest.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Here&#39;s how to pave a highway.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Leave Something Out&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;Laura Shapiro shares an anecdote in &lt;em&gt;Something from the Oven&lt;/em&gt; that box cake mixes&lt;span style=&#34;font-family: sans-serif&#34;&gt;—&lt;/span&gt;the ones where you just add eggs and water&lt;span style=&#34;font-family: sans-serif&#34;&gt;—&lt;/span&gt;at one point embedded the eggs directly in the mix,&#xA;dehydrated to be as shelf-stable as the rest.&#xA;Consumers merely added water,&#xA;but sales were low.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Psychologist Ernest Dichter suggested leaving out the dehydrated eggs and directing the consumer to add their own.&#xA;Consumers felt more engaged,&#xA;and sales skyrocketed.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Let the reader add their own eggs.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Writing is Code Golf&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;Code golf&lt;sup class=&#34;footnote-ref&#34; id=&#34;fnref:Code-golf-is-a-f&#34;&gt;&lt;a href=&#34;#fn:Code-golf-is-a-f&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; can be fun, but it is infamous for yielding unmaintainable real-world code.&#xA;Squishing as much information as possible into as few characters as possible inevitably sacrifices reader understanding.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;The better code golf would be to optimize for reader time,&#xA;not character count.&#xA;That is, measure density as:&lt;/p&gt;&#xA;&lt;p&gt;&lt;span class=&#34;math display&#34;&gt;\[\dfrac{meaning\,gleaned}{time\ spent\ reading}\]&lt;/span&gt;&lt;/p&gt;&lt;p&gt;In writing,&#xA;this kind of density means everything.&#xA;There is no compiler, scaling, or even syntax to worry about.&#xA;There is only the reader.&#xA;They float in orbit,&#xA;moving from piece to piece until they spot something interesting to land on.&#xA;Clear words are like electromagnets that pull them in.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Be Nontechnical&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;Technical ideas can be expressed nontechnically a lot more often than you may realize.&#xA;It is a matter of time and effort.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;What is a static website generator?&#xA;Take ten seconds to describe it in your head before continuing.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Here is mine:&lt;/p&gt;&#xA;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;A static website generator turns documents into websites.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&#xA;&lt;p&gt;What is Markdown? Again, try it yourself.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Mine:&lt;/p&gt;&#xA;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Markdown is an agreement on how to indicate rich text in plain text.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&#xA;&lt;p&gt;Your descriptions were probably more precise.&#xA;Maybe you meandered a little and used some technical terms.&#xA;The result of those actions is slightly more meaning,&#xA;but it&#39;s a lot less understandable to laypeople.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Usually the trade is not worth it.&#xA;Readers not in your mindset will be exhausted easily.&#xA;Spend the effort to be at least one step less technical than is your instinct.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Use Imagery&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;Recall the seeds planted in you by your grade school training on imagery.&#xA;It’s difficult to nurture the habit,&#xA;but even a little thought can bloom beautiful prose.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Instill Understanding, not Correctness&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;&lt;span class=&#34;math inline&#34;&gt;\(E=mc²\)&lt;/span&gt; is technically wrong. The actual equation for energy is&lt;/p&gt;&#xA;&lt;p&gt;&lt;span class=&#34;math display&#34;&gt;\[E=\sqrt{m²c^4 + p^2c^2}\]&lt;/span&gt;&lt;/p&gt;&lt;p&gt;where &lt;span class=&#34;math inline&#34;&gt;\(p\)&lt;/span&gt; is momentum.&#xA;&lt;span class=&#34;math inline&#34;&gt;\(E=mc²\)&lt;/span&gt; is a simplification that works well enough for human-scale speeds.&#xA;But it is still taught in classrooms,&#xA;all the way until reaching the point where it breaks down&lt;span style=&#34;font-family: sans-serif&#34;&gt;—&lt;/span&gt;which most disciplines never reach.&#xA;It is easier to teach that way.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Mold your concepts to be taught easily.&#xA;Do not fret about being correct at the edges.&#xA;Do not even mention the edges.&#xA;They are a distraction from the teaching.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Prefer Understanding over Grammar&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;A grammar exists to make communication easier.&#xA;But the English grammar was not constructed;&#xA;it grew and grows organically.&#xA;Patterns in sentence structure existed before anyone wrote them down,&#xA;and new developments aren&#39;t decided by some council of elders.&#xA;They&#39;re decided by popular use.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;The English grammar is a description,&#xA;not a prescription.&#xA;Grammars and dictionaries are continually updated to match current usage,&#xA;not the other way around.&lt;sup class=&#34;footnote-ref&#34; id=&#34;fnref:As-an-example-of&#34;&gt;&lt;a href=&#34;#fn:As-an-example-of&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Aim to be understood.&#xA;Don&#39;t let any rule get in the way.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Use Staging&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;Like code, the worst person to test what you&#39;ve written is you.&#xA;Find a friend who enjoys reviewing your work constructively,&#xA;or stash the piece in some staging area and look at it in a month with fresh eyes.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;You&#39;ll learn what works and what makes you bored of reading.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Give Yourself a Break&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;After all this,&#xA;it&#39;s better to publish something&#xA;&lt;a href=&#34;/90.html&#34;&gt;90% done&lt;/a&gt;&#xA;than to toil away trying to reach 100% forever.&#xA;Give yourself some slack and hit the button.&lt;/p&gt;&#xA;&#xA;&lt;div class=&#34;footnotes&#34;&gt;&#xA;&#xA;&lt;hr/&gt;&#xA;&#xA;&lt;ol&gt;&#xA;&lt;li id=&#34;fn:Code-golf-is-a-f&#34;&gt;&lt;em&gt;Code golf&lt;/em&gt; is a form of entertainment where programmers try to solve a programming prompt in as little code as possible, however unreadable or unmaintainable the result may be.&lt;/li&gt;&#xA;&#xA;&lt;li id=&#34;fn:As-an-example-of&#34;&gt;As an example of the bleeding edge between popular use and description: According to &lt;a href=&#34;https://www.oed.com/search/dictionary/?scope=Entries&amp;amp;q=song&#34; target=&#34;_blank&#34;&gt;all&lt;/a&gt; &lt;a href=&#34;https://www.dictionary.com/browse/song&#34; target=&#34;_blank&#34;&gt;major&lt;/a&gt; &lt;a href=&#34;https://www.merriam-webster.com/dictionary/song&#34; target=&#34;_blank&#34;&gt;dictionaries&lt;/a&gt;, &lt;em&gt;songs&lt;/em&gt; must have lyrics. If you go by that, the Mario theme is not a song. Much of the EDM genre is not songs.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&#xA;&lt;/div&gt;&#xA;&lt;/body&gt;&lt;/html&gt;</description>
+      <description>&lt;html&gt;&lt;head&gt;&lt;/head&gt;&lt;body&gt;&#xA;&#xA;&lt;p&gt;Like a programming language,&#xA;English&#39;s purpose is to move ideas.&#xA;There are many ways to do the same job,&#xA;some more effective than others.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;But unlike code,&#xA;English presents two roads that ideas can drive down:&#xA;the spoken word and the written word.&#xA;They lead the same place,&#xA;but one is a windy one-lane dirt road full of intersections and backtracking.&#xA;The other is a coastal highway.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;When we write,&#xA;we pave the highway.&#xA;We put in an enormous amount of effort up front to benefit people we don&#39;t even know will come.&#xA;If we instead write as if we are speaking,&#xA;the highway is quickly eroded by waters of disinterest.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Here&#39;s how to pave a highway.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;&lt;a name=&#34;exclude&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Leave Something Out&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;Laura Shapiro shares an anecdote in &lt;em&gt;Something from the Oven&lt;/em&gt; that box cake mixes&lt;span style=&#34;font-family: sans-serif&#34;&gt;—&lt;/span&gt;the ones where you just add eggs and water&lt;span style=&#34;font-family: sans-serif&#34;&gt;—&lt;/span&gt;at one point embedded the eggs directly in the mix,&#xA;dehydrated to be as shelf-stable as the rest.&#xA;Consumers merely added water,&#xA;but sales were low.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Psychologist Ernest Dichter suggested leaving out the dehydrated eggs and directing the consumer to add their own.&#xA;Consumers felt more engaged,&#xA;and sales skyrocketed.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Let the reader add their own eggs.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Writing is Code Golf&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;Code golf&lt;sup class=&#34;footnote-ref&#34; id=&#34;fnref:Code-golf-is-a-f&#34;&gt;&lt;a href=&#34;#fn:Code-golf-is-a-f&#34;&gt;1&lt;/a&gt;&lt;/sup&gt; can be fun, but it is infamous for yielding unmaintainable real-world code.&#xA;Squishing as much information as possible into as few characters as possible inevitably sacrifices reader understanding.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;The better code golf would be to optimize for reader time,&#xA;not character count.&#xA;That is, measure density as:&lt;/p&gt;&#xA;&lt;p&gt;&lt;span class=&#34;math display&#34;&gt;\[\dfrac{meaning\,gleaned}{time\ spent\ reading}\]&lt;/span&gt;&lt;/p&gt;&lt;p&gt;In writing,&#xA;this kind of density means everything.&#xA;There is no compiler, scaling, or even syntax to worry about.&#xA;There is only the reader.&#xA;They float in orbit,&#xA;moving from piece to piece until they spot something interesting to land on.&#xA;Clear words are like electromagnets that pull them in.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Be Nontechnical&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;Technical ideas can be expressed nontechnically a lot more often than you may realize.&#xA;It is a matter of time and effort.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;What is a static website generator?&#xA;Take ten seconds to describe it in your head before continuing.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Here is mine:&lt;/p&gt;&#xA;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;A static website generator turns documents into websites.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&#xA;&lt;p&gt;What is Markdown? Again, try it yourself.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Mine:&lt;/p&gt;&#xA;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;Markdown is an agreement on how to indicate rich text in plain text.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&#xA;&lt;p&gt;Your descriptions were probably more precise.&#xA;Maybe you meandered a little and used some technical terms.&#xA;The result of those actions is slightly more meaning,&#xA;but it&#39;s a lot less understandable to laypeople.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Usually the trade is not worth it.&#xA;Readers not in your mindset will be exhausted easily.&#xA;Spend the effort to be at least one step less technical than is your instinct.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Use Imagery&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;Recall the seeds planted in you by your grade school training on imagery.&#xA;It’s difficult to nurture the habit,&#xA;but even a little thought can bloom beautiful prose.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Instill Understanding, not Correctness&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;&lt;span class=&#34;math inline&#34;&gt;\(E=mc²\)&lt;/span&gt; is technically wrong. The actual equation for energy is&lt;/p&gt;&#xA;&lt;p&gt;&lt;span class=&#34;math display&#34;&gt;\[E=\sqrt{m²c^4 + p^2c^2}\]&lt;/span&gt;&lt;/p&gt;&lt;p&gt;where &lt;span class=&#34;math inline&#34;&gt;\(p\)&lt;/span&gt; is momentum.&#xA;&lt;span class=&#34;math inline&#34;&gt;\(E=mc²\)&lt;/span&gt; is a simplification that works well enough for human-scale speeds.&#xA;But it is still taught in classrooms,&#xA;all the way until reaching the point where it breaks down&lt;span style=&#34;font-family: sans-serif&#34;&gt;—&lt;/span&gt;which most disciplines never reach.&#xA;It is easier to teach that way.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Mold your concepts to be taught easily.&#xA;Do not fret about being correct at the edges.&#xA;Do not even mention the edges.&#xA;They are a distraction from the teaching.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Prefer Understanding over Grammar&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;A grammar exists to make communication easier.&#xA;But the English grammar was not constructed;&#xA;it grew and grows organically.&#xA;Patterns in sentence structure existed before anyone wrote them down,&#xA;and new developments aren&#39;t decided by some council of elders.&#xA;They&#39;re decided by popular use.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;The English grammar is a description,&#xA;not a prescription.&#xA;Grammars and dictionaries are continually updated to match current usage,&#xA;not the other way around.&lt;sup class=&#34;footnote-ref&#34; id=&#34;fnref:As-an-example-of&#34;&gt;&lt;a href=&#34;#fn:As-an-example-of&#34;&gt;2&lt;/a&gt;&lt;/sup&gt;&lt;/p&gt;&#xA;&#xA;&lt;p&gt;Aim to be understood.&#xA;Don&#39;t let any rule get in the way.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Use Staging&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;Like code, the worst person to test what you&#39;ve written is you.&#xA;Find a friend who enjoys reviewing your work constructively,&#xA;or stash the piece in some staging area and look at it in a month with fresh eyes.&lt;/p&gt;&#xA;&#xA;&lt;p&gt;You&#39;ll learn what works and what makes you bored of reading.&lt;/p&gt;&#xA;&#xA;&lt;h2&gt;Give Yourself a Break&lt;/h2&gt;&#xA;&#xA;&lt;p&gt;After all this,&#xA;it&#39;s better to publish something&#xA;&lt;a href=&#34;/90.html&#34;&gt;90% done&lt;/a&gt;&#xA;than to toil away trying to reach 100% forever.&#xA;Give yourself some slack and hit the button.&lt;/p&gt;&#xA;&#xA;&lt;div class=&#34;footnotes&#34;&gt;&#xA;&#xA;&lt;hr/&gt;&#xA;&#xA;&lt;ol&gt;&#xA;&lt;li id=&#34;fn:Code-golf-is-a-f&#34;&gt;&lt;em&gt;Code golf&lt;/em&gt; is a form of entertainment where programmers try to solve a programming prompt in as little code as possible, however unreadable or unmaintainable the result may be.&lt;/li&gt;&#xA;&#xA;&lt;li id=&#34;fn:As-an-example-of&#34;&gt;As an example of the bleeding edge between popular use and description: According to &lt;a href=&#34;https://www.oed.com/search/dictionary/?scope=Entries&amp;amp;q=song&#34; target=&#34;_blank&#34;&gt;all&lt;/a&gt; &lt;a href=&#34;https://www.dictionary.com/browse/song&#34; target=&#34;_blank&#34;&gt;major&lt;/a&gt; &lt;a href=&#34;https://www.merriam-webster.com/dictionary/song&#34; target=&#34;_blank&#34;&gt;dictionaries&lt;/a&gt;, &lt;em&gt;songs&lt;/em&gt; must have lyrics. If you go by that, the Mario theme is not a song. Much of the EDM genre is not songs.&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&#xA;&lt;/div&gt;&#xA;&lt;/body&gt;&lt;/html&gt;</description>
       <content:encoded><![CDATA[<html><head></head><body>
 
 <p>Like a programming language,
@@ -1613,6 +1789,8 @@ If we instead write as if we are speaking,
 the highway is quickly eroded by waters of disinterest.</p>
 
 <p>Here's how to pave a highway.</p>
+
+<p><a name="exclude"></a></p>
 
 <h2>Leave Something Out</h2>
 

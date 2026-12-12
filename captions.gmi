@@ -1,0 +1,41 @@
+# Don't Describe Your Art
+
+I took a wine tasting class once. Partway through, the instructor asked us to write down flavor notes of each wine. "No wrong answers, just write what you feel!"
+
+Confidently writing down notes like *sunset* and *winter* and *Christmas*, I later felt embarrassed when the instructor listed the actual notes and congratulated the people who "got them right".
+
+I'll never forget that feeling. Of deflatement. That for a moment, I'd hatched my own interpretation from nothing. Then it was swiped away by an expert and purported naïve.
+
+## Photography
+
+I'm a photographer, and it helps me to study others' photographs. So far I've found only two types of photos in this world. There's the type that gives me that feeling back, and the type that swipes it away.
+
+The difference isn't the composition or colors or angle or subject. It's simply whether or not the artist has described the photograph. A title or caption or piece of commentary brings me right back to that wine tasting class, the one where I got it wrong.
+
+## Examples
+
+I've hidden captions below to allow you to interpret the photos for yourself. Once you have, reveal the caption.
+
+                     <click to reveal>       Does God Exist? #god #religion #christianity #jesusismysavior #deepphotos         
+
+                     <click to reveal>       I thought it was cute that the cats and the houses were the same       size! How do they fit in there??         
+
+                     <click to reveal>       They should really take better care of their signage, I nearly got       lost.         
+
+Did I sufficiently ruin the photos for you? If you're like me, the photos had some mystery and sparked some imagination. Then the author ruined it.[^1]
+
+[^1]: The captions are fake. The photos are my own.
+
+I've seen exceptions, like a title that participates in the art by misdirection or mystery. But in my opinion 99% of the time they detract from it.
+
+(I'm not including alt text in my critique here, which is purely assistive.)
+
+## What If You Need To Title Them?
+
+I recently created a store for my own photos and, needing to put *something* in the title field, chose to name them by year and order: `2026-A` `2026-B`, etc.
+
+In a way this is what wine does on its own. Wine labels may have more pizazz than an alphanumeric ID, but they don't say much about the flavor beyond a broad category.
+
+Be like the wine, not the wine class. Leave something out. Let the viewer handle the interpretive last mile! Let them bring their life experiences to the table and relate with the art in a way that works for them.
+
+=> localhost:8100/english.html#exclude Leave something out.

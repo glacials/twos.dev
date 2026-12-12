@@ -530,6 +530,38 @@
         "img/brownnote-trackpoops.png"
       ]
     },
+    "public/img/captions-cats.JPG": {
+      "generator": "winter-static-v1",
+      "hash": "346bcbc57407c289ed3d40c6efdfb1dc3cc125057c6f0f9c9345027f250af60b",
+      "kind": "static",
+      "outputs": [
+        "img/captions-cats.JPG"
+      ]
+    },
+    "public/img/captions-desc.jpeg": {
+      "generator": "winter-static-v1",
+      "hash": "4db5d22fa771bf2318853b23946c92586ed37b2b85ff6e5478e58ee24ab9ba79",
+      "kind": "static",
+      "outputs": [
+        "img/captions-desc.jpeg"
+      ]
+    },
+    "public/img/captions-doll.JPG": {
+      "generator": "winter-static-v1",
+      "hash": "48a0cb62949ada67dd293555a837558f1f08e66288151638c57f2dd03c33e8f2",
+      "kind": "static",
+      "outputs": [
+        "img/captions-doll.JPG"
+      ]
+    },
+    "public/img/captions-god.jpg": {
+      "generator": "winter-static-v1",
+      "hash": "2b58aedf4e7245b1e4757be9270f63884383f0705a59ffff78bce7fbd02cbd16",
+      "kind": "static",
+      "outputs": [
+        "img/captions-god.jpg"
+      ]
+    },
     "public/img/china-breadsoda.jpg": {
       "generator": "winter-static-v1",
       "hash": "5c56817cc3ee8397b25e39c9f67085ecae539862459bd78372240567bd685773",
@@ -1738,6 +1770,15 @@
         "buttons.gmi"
       ]
     },
+    "src/cold/captions.md": {
+      "generator": "winter-document-v1",
+      "hash": "fec90ab49eddef4aa249329e4e2a4fd336e1e0426bc7c376c9e01d9a0c322c1e",
+      "kind": "document",
+      "outputs": [
+        "/captions.html",
+        "captions.gmi"
+      ]
+    },
     "src/cold/china.md": {
       "generator": "winter-document-v1",
       "hash": "802ab493c68c95c48ecfb2e7c63788cdd5d7d8f0fb708e94b361194e5b294625",
@@ -1821,7 +1862,7 @@
     },
     "src/cold/english.md": {
       "generator": "winter-document-v1",
-      "hash": "9bafca618db748769b773e3015cd63479f8594279d1d4e76ee41d1d04fd3feec",
+      "hash": "017729252feac8630e6133b7fb8e13b15ab5baa38c86fbb54cab9ea1703fb2c1",
       "kind": "document",
       "outputs": [
         "/english.html",
