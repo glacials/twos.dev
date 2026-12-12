@@ -28,6 +28,7 @@ the highway is quickly eroded by waters of disinterest.
 
 Here's how to pave a highway.
 
+<a name="exclude"></a>
 ## Leave Something Out
 
 Laura Shapiro shares an anecdote in _Something from the Oven_ that box cake mixes—the ones where you just add eggs and water—at one point embedded the eggs directly in the mix,
